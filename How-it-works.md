@@ -1,6 +1,6 @@
 ### First run
 The first time this addon is loaded it will automatically parse all the gear on your character and your MogHouse. 
-For each peice of gear the addon will retrieve information from the resources and then start parsing strings to pull out individual values needed for calculations. It then stores every single peice of gear in a table format and aves it to file for future loading. Any new piece of gear acquired after this first run is automatically added to the file on the first time its equipped.
+For each peice of gear the addon will retrieve information from the resources and then start parsing strings to pull out individual values needed for calculations. It then stores every single peice of gear in a table format and saves it to file for future loading. Any new piece of gear acquired after this first run is automatically added to the file on the first time its equipped (this applies if you change augments on the item).
 
 ### after first run
 
