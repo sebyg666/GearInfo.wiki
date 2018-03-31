@@ -2,3 +2,4 @@
 * [[Getting Started]]
   * [[Display explanation]]
 * [[Commands list]]
+* [[Gearswap]]
