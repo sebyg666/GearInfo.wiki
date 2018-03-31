@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Getting Started]]
   * [[Display explanation]]
+  * [[How it works]]
 * [[Commands list]]
 * [[Gearswap]]
