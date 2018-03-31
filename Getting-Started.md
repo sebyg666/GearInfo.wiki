@@ -18,3 +18,5 @@ The first time you run this addon it will create a couple of files and depending
 If at this point you get any errors and the display does not show please contact me via the issues button on the github or email me at sebyg666@hotmail.com.  
 The display looks like this:  
 ![Imgur](https://i.imgur.com/ovPzmb5.jpg)  
+
+[Display](https://github.com/sebyg666/GearInfo/wiki/Display-explanation) Information can be found here.
