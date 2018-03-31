@@ -7,3 +7,8 @@ As you can see from the directory i have made Luas for a lot of people so i keep
 My luas are NOT for the feint-hearted, the ones i personally used and the ones i coded for some people are extremely in depth and can have over 100 sets to fill in with your gear. Most sets use inheritance from previous sets so you dont have to populate every slot, makes life a bit simpler.
 
 If you want to make your-self cry at the ridiculous amounts of potential sets possible with the use of GearInfo have a look at [this gear file](https://github.com/sebyg666/Personal-Projects/blob/master/lua%20Projects/GearSwap/data/Padrobond_DNC_Gear.lua) for DNC.
+
+All of my Gearswaps have a nifty little display that updates on the fly to show you what sets are being used. here is an example of some and their changes:  
+![Imgur](https://i.imgur.com/ywKP31R.png) ![Imgur](https://i.imgur.com/wdOxmW3.png) ![Imgur](https://i.imgur.com/WHJOApZ.png)  
+This is the one from my BLU.lua [Learning] being a display for using the blue mage gloves to aid in learning spells.
+
