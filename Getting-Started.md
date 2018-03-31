@@ -19,4 +19,6 @@ If at this point you get any errors and the display does not show please contact
 The display looks like this:  
 ![Imgur](https://i.imgur.com/ovPzmb5.jpg)  
 
-[Display](https://github.com/sebyg666/GearInfo/wiki/Display-explanation) Information can be found here.
+* ### More info
+[Display](https://github.com/sebyg666/GearInfo/wiki/Display-explanation) - Information on the display.  
+[How it works](https://github.com/sebyg666/GearInfo/wiki/How-it-works) - information on what the code does.
