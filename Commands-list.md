@@ -2,7 +2,38 @@ Here is a list of commands for the addon and what they do. If a mistake is made 
 All commands are prefixed with **_//gi_** if typed in the chat and simply _**gi**_ if in the console screen.  
 For example - **_//gi help_**
 
-* **help** - Shows a full list of command sin the game chat.
-* **rank** - Will show your current setting for your unity rank
+* **help** - Shows a full list of commands in the game chat.
+* **reload** or **r** - will reload GearInfo and its saved settings.
+* **rank** - Will show your current setting for your unity rank in the game chat.
   * **rank** **_[number]_** - Replace _**[number]**_ with your Unities Rank so that Unity gear can be used with the correct values (use the **parse** command after to update all of the gear in file with the correct rank and values).
 * **parse** - Will parse all of your gear in your inventories (including MH) to file.
+* **hide** - Will toggle visibility of the GearInfo display.
+* **show** _**[sub-command]**_ - Replace _**[sub-command]**_ with **haste**, **tp** or **acc**.
+  * **haste** - Toggle display of total haste value.
+  * **tp** - Toggle display of tp value.
+  * **acc** - Toggle display of accuracy value (recommend off as causes some FPS drops due to on the fly calculations).
+* **brd** **_[number]_** - Replace _**[number]** with your parties Bards max March bonus (this will not be permanently saved)
+  * **brd add** **_[name] [bonus]_** - Replace **_[name] [bonus]_** with the name of your friends Bard and his march bonus.  
+eg; _**//gi brd add bob 7**_ will add bob with his bonus of 7 to the settings file.  
+This is saved permanently in the settings and will be used when they are in the party and singing songs.
+  * **brd delete** **_[name]_** - Replace **_[name]_** with the persons settings you wish to remove from the settings file.
+* **dnc** - Toggle on if the dancer in your party is **MAIN** dancer and has samba merits so the haste calculations are performed correctly.
+* **updategs** or **ugs** - Toggle sending values to Gearswap on and off
+  * **updategs** _**[bool]**_ or **ugs** _**[bool]**_ - Use _**true**_ or _**false**_ to set manually eg; _**//gi ugs true**_ 
+
+***
+
+The following commands are used to manually add values to the calculator. These commands will be very useful to calculate things like how many hits you will need to get to 1000 tp etc.  
+Make sure updating Gearswap automatically is off with _**//gi ugs false**_ if you do not want your gear to change while messing with the numbers (if you have Gearswap set up for it that is).  
+The following commands will all require an _**[operator]**_ and **_[number]_** value. Operators accepted are **+** or **-**
+* **stp** - add or subtract **Store TP** from the calculator manually.  
+eg; _**//gi stp +10**_
+* **dw** - add or subtract **Duel Wield** from the calculator manually.
+* **dwn** - add or subtract **Duel Wield NEEDED** from the calculator manually.
+* **ghaste** - add or subtract **gear haste** from the calculator manually.
+* **mhaste** - add or subtract **magic buff haste** from the calculator manually.
+* **jahaste** - add or subtract **job ability buff haste** from the calculator manually.  
+* **save** or **s** **wstp** - Save the current total **Store TP** value displayed as the tp value used in your WeaponSkill set to calculate the number of hits to 1000 tp.  
+eg; _**//gi s wstp**_
+* **delete** or **d** **wstp** - delete the currently saved value of **Store TP** used in your WS set
+
