@@ -1,5 +1,3 @@
-# Getting Started
-
 Here is a quick guide on how to grab the addon.
 
 * ### Download
