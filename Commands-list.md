@@ -20,6 +20,7 @@ This is saved permanently in the settings and will be used when they are in the 
 * **dnc** - Toggle on if the dancer in your party is **MAIN** dancer and has samba merits so the haste calculations are performed correctly.
 * **updategs** or **ugs** - Toggle sending values to Gearswap on and off
   * **updategs** _**[bool]**_ or **ugs** _**[bool]**_ - Use _**true**_ or _**false**_ to set manually eg; _**//gi ugs true**_ 
+* **update** - while auto updating Gearswap is off this command will update Gearswap once (not continually)
 
 ***
 
@@ -34,6 +35,17 @@ eg; _**//gi stp +10**_
 * **mhaste** - add or subtract **magic buff haste** from the calculator manually.
 * **jahaste** - add or subtract **job ability buff haste** from the calculator manually.  
 * **save** or **s** **wstp** - Save the current total **Store TP** value displayed as the tp value used in your WeaponSkill set to calculate the number of hits to 1000 tp.  
-eg; _**//gi s wstp**_
-* **delete** or **d** **wstp** - delete the currently saved value of **Store TP** used in your WS set
+eg; _**//gi s wstp**_  
+The display will change appropriately to show you the information.  
+![Imgur](https://i.imgur.com/ovPzmb5.jpg) ![Imgur](https://i.imgur.com/CGBAlfx.png)  
+Notice the change in wording to indicate the **Store TP** value for the WS.
+* **delete** or **d** **wstp** - delete the currently saved value of **Store TP** used in your WS set.  
+
+***
+
+To remove all your custom Values easily just use _**//gi r**_.  
+
+***
+
+
 
