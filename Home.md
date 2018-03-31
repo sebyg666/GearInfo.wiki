@@ -12,3 +12,5 @@ I highly recommend if you want to use this addon that you create a GitHub accoun
 I am still working on this addon even though I do not play the game any more. My friends that do play keep me notified of issues that arise due to updates and i strive to keep it updated best i can. Its been tested by a few people for the last 2 years since its inception and they have all reported massive DPS improvements while playing and using my Gearswap files in conjunction with GearInfo.
 
 I hope you enjoy using this addon as much as I enjoyed creating it. Please use the issue tracker to report bugs and if you have any questions you can email me at sebyg666@hotmail.com
+
+I will Happily accept any donations people wish to send me at the above email address via Paypal. it does help with the motivation to keep it updated ^^.
