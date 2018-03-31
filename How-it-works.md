@@ -4,4 +4,4 @@ For each peice of gear the addon will retrieve information from the resources an
 
 ### after first run
 
-while GI is loaded it will be checking your currently equipped gear twice a second and more if you play at 60 fps. it also read packets to update values for buffs amongst other things. with all this information and your current job and sub job and your skills etc, it calculates all the things you see displayed. These values can then be sent to Gearswap to be used in set selcetion.
+while GI is loaded it will be checking your currently equipped gear twice a second and more if you play at 60 fps. it also read packets to update values for buffs amongst other things. with all this information and your current job and sub job and your skills, merits, job points, etc, it calculates all the things you see displayed. These values can then be sent to Gearswap to be used in set selection.
