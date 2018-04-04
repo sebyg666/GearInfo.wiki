@@ -84,7 +84,9 @@ function determine_haste_group()
 		end
 	end
 end
-
+```
+_**I split these 2 functions up because i prefer putting the Gearinfo function in my globals, that way all my files have access, offcourse you can just combine the 2 functions.**_
+```lua
 function job_self_command(cmdParams, eventArgs)
     gearinfo(cmdParams, eventArgs)
 end
