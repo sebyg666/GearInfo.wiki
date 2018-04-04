@@ -12,6 +12,7 @@ For example - **_//gi help_**
   * **haste** - Toggle display of total haste value.
   * **tp** - Toggle display of tp value.
   * **acc** - Toggle display of accuracy value (recommend off as causes some FPS drops due to on the fly calculations).
+  * **dt** - Toggle display of DT, PDT, MDT, BDT, and MDT2 and PDT2 if available + a display of them combined.
 * **brd** **_[number]_** - Replace _**[number]** with your parties Bards max March bonus (this will not be permanently saved)
   * **brd add** **_[name] [bonus]_** - Replace **_[name] [bonus]_** with the name of your friends Bard and his march bonus.  
 eg; _**//gi brd add bob 7**_ will add bob with his bonus of 7 to the settings file.  
