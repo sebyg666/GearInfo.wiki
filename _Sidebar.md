@@ -3,5 +3,5 @@
   * [[Display explanation]]
   * [[How it works]]
 * [[Commands list]]
-* [[Gearswap]]
-  *[[Code needed]]
+* [[Gearswap]]  
+  * [[Code needed]]
