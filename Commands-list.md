@@ -17,6 +17,7 @@ For example - **_//gi help_**
   * **brd add** **_[name] [bonus]_** - Replace **_[name] [bonus]_** with the name of your friends Bard and his march bonus.  
 eg; _**//gi brd add bob 7**_ will add bob with his bonus of 7 to the settings file.  
 This is saved permanently in the settings and will be used when they are in the party and singing songs.
+  * _Note that Joachim and Ulmia are added by default since version 1.6.5.2_
   * **brd delete** **_[name]_** - Replace **_[name]_** with the persons settings you wish to remove from the settings file.
 * **dnc** - Toggle on if the dancer in your party is **MAIN** dancer and has samba merits so the haste calculations are performed correctly.
 * **updategs** or **ugs** - Toggle sending values to Gearswap on and off
