@@ -15,7 +15,7 @@ I hope you enjoy using this addon as much as I enjoyed creating it. Please use t
 
 I will Happily accept any donations people wish to send me at the above email address via Paypal. it does help with the motivation to keep it updated ^^.  
 
-Feedback if you needed any help desciding to use the addon ^^. 
+Feedback if you needed any help desciding to use the addon. 
 ![Imgur](https://i.imgur.com/MgvmCbm.png)   
 ![Imgur](https://i.imgur.com/yC0MiHQ.png)  
 ![Imgur](https://i.imgur.com/742GB12.png)  
