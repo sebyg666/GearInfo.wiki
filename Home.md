@@ -13,4 +13,18 @@ I am still working on this addon even though I do not play the game any more. My
 
 I hope you enjoy using this addon as much as I enjoyed creating it. Please use the issue tracker to report bugs and if you have any questions you can email me at sebyg666@hotmail.com
 
-I will Happily accept any donations people wish to send me at the above email address via Paypal. it does help with the motivation to keep it updated ^^.
+I will Happily accept any donations people wish to send me at the above email address via Paypal. it does help with the motivation to keep it updated ^^.  
+
+Feedback if you needed any help desciding to use the addon ^^. 
+![Imgur](https://i.imgur.com/MgvmCbm.png)   
+![Imgur](https://i.imgur.com/yC0MiHQ.png)  
+![Imgur](https://i.imgur.com/742GB12.png)  
+![Imgur](https://i.imgur.com/t0fqWk0.png)  
+![Imgur](https://i.imgur.com/WKzb1L0.png)  
+![Imgur](https://i.imgur.com/eE0fBYS.png)  
+![Imgur](https://i.imgur.com/46HG6B7.png)  
+![Imgur](https://i.imgur.com/puUK5pp.png)  
+![Imgur](https://i.imgur.com/gQ6gYo0.png)  
+![Imgur](https://i.imgur.com/j57vC49.png)  
+![Imgur](https://i.imgur.com/ITRRY5u.png)  
+![Imgur](https://i.imgur.com/of1IzsS.png) 
