@@ -3,7 +3,7 @@ All commands are prefixed with **_//gi_** if typed in the chat and simply _**gi*
 For example - **_//gi help_**
 
 * **help** - Shows a full list of commands in the game chat.
-* **reload** or **r** - will reload GearInfo and its saved settings.
+* **reload** or **r** - will reload GearInfo and its saved settings. Will auto save buff and party structure to file so information is not lost on reload.
 * **rank** - Will show your current setting for your unity rank in the game chat.
   * **rank** **_[number]_** - Replace _**[number]**_ with your Unities Rank so that Unity gear can be used with the correct values (use the **parse** command after to update all of the gear in file with the correct rank and values).
 * **parse** - Will parse all of your gear in your inventories (including MH) to file.
@@ -19,7 +19,13 @@ eg; _**//gi brd add bob 7**_ will add bob with his bonus of 7 to the settings fi
 This is saved permanently in the settings and will be used when they are in the party and singing songs.
   * _Note that Joachim and Ulmia are added by default since version 1.6.5.2_
   * **brd delete** **_[name]_** - Replace **_[name]_** with the persons settings you wish to remove from the settings file.
-* **dnc** - Toggle on if the dancer in your party is **MAIN** dancer and has samba merits so the haste calculations are performed correctly.
+* **cor** **_[number]_** - Same as above but for Phantom Rolls
+  * **cor add** **_[name] [bonus]_**
+  * **cor delete** **_[name]_**
+* **geo** **_[number]_** - Same as above but for Geomancy
+  * **geo add** **_[name] [bonus]_**
+  * **geo delete** **_[name]_**
+* **dnc** - Toggle on if the dancer in your party is **MAIN** dancer and is /anon and has samba merits so the haste calculations are performed correctly.
 * **updategs** or **ugs** - Toggle sending values to Gearswap on and off
   * **updategs** _**[bool]**_ or **ugs** _**[bool]**_ - Use _**true**_ or _**false**_ to set manually eg; _**//gi ugs true**_ 
 * **update** - while auto updating Gearswap is off this command will update Gearswap once (not continually)
