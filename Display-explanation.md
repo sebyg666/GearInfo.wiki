@@ -18,13 +18,6 @@ They show the TP return for your WS (does not include multi hits) and the number
 * **[T.Haste:####/1024]** - Current total of all haste values based on their caps **AND** the overall cap. The value will display red if your are over the cap
 * **[acc:####, ####]** - Current value of **Accuracy** calculated from equipment, merits, traits, jp, gifts and buffs
 * **[r.acc:####]** - Current value of **Ranged Accuracy** calculated from equipment, merits, traits, jp, gifts and buffs
-### [Defence Info]
-* **[DT:##/50]** - total **DT** from gear uncapped
-* **[PDT:##/50]** - total **PDT** from gear uncapped
-* **[MDT:##/50]** - total **MDT** from gear uncapped
-* **[BDT:##/50]** - total **BDT** from gear uncapped
-* **[PDT2:##/50]** - total **PDT 2** from gear uncapped
-* **[MDT2:##/50]** - total **MDT 2** from gear uncapped
 ### [Combined Defence]
 * **[DT:##/50]** - total **DT** from gear
 * **[PDT:##/50]** - total combined **DT + PDT + PDT 2** from gear with caps
