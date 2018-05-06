@@ -10,8 +10,10 @@ They show the TP return for your WS (does not include multi hits) and the number
   * **[R.hits after WS:##]** - This will also display if you have a ranged weapon and ammo equipped.
 ### [Gear Info]
 * **[STP:##]** - Current value of **Store TP** equipped, merits, traits, jp, gifts and buffs
-* **[DW:##]** - Current value of **Duel Wield** equipped, merits, traits, jp, gifts and buffs
-* **[DW Needed:##]** - This display will show while wielding 2 weapons. The value shown is the value of DW you currently need in Gear based on the total haste values and the delay of your weapons to reach _**maximum attack rate**_
+* **[DW:##]** - Current value of **Duel Wield** equippment and buffs
+* **[DW Needed:##]** - This display will show while wielding 2 weapons. The value shown is the value of DW you currently need in Gear based on the total haste values and the delay of your weapons and DW from Merits, JP, Traits, and gifts to reach _**optimum attack rate**_
+* **[MA:##]** - Current value of **Martial Arts** from equippment and buffs
+* **[MA Needed:##]** - This display will show while un-armed or using H2H. The value shown is the value of MA you currently need in Gear based on the total haste values and the delay of your weapon and Martial Arts from Merits, JP, Traits, and gifts to reach _**optimum attack rate**_
 * **[G.Haste:###/256]** - Currently equipped total **Haste** and its max value. Will display red if over the cap
 * **[M.Haste:###/448]** - Current total **Magic Haste** from buffs and its max value. Will display red if over the cap
 * **[J.Haste:###/256]** - Current total **Job ability Haste** from buffs and its max value. Will display red if over the cap
