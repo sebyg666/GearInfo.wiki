@@ -19,7 +19,11 @@ They show the TP return for your WS (does not include multi hits) and the number
 * **[J.Haste:###/256]** - Current total **Job ability Haste** from buffs and its max value. Will display red if over the cap
 * **[T.Haste:####/1024]** - Current total of all haste values based on their caps **AND** the overall cap. The value will display red if your are over the cap
 * **[acc:####, ####]** - Current value of **Accuracy** calculated from equipment, merits, traits, jp, gifts and buffs
+* **[att:####, ####]** - Current value of **Attack** calculated from equipment, merits, traits, jp, gifts and buffs
 * **[r.acc:####]** - Current value of **Ranged Accuracy** calculated from equipment, merits, traits, jp, gifts and buffs
+* **[r.att:####]** - Current value of **Ranged Attack** calculated from equipment, merits, traits, jp, gifts and buffs
+* **[eva.:####]** - Current value of **Evasion** calculated from equipment, merits, traits, jp, gifts and buffs
+* **[def.:####]** - Current value of **Defence** calculated from equipment, merits, traits, jp, gifts and buffs
 ### [Combined Defence]
 * **[DT:##/50]** - total **DT** from gear
 * **[PDT:##/50]** - total combined **DT + PDT + PDT 2** from gear with caps
