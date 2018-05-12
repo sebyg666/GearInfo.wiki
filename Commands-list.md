@@ -7,21 +7,26 @@ For example - **_//gi help_**
 * **rank** - Will show your current setting for your unity rank in the game chat.
   * **rank** **_[number]_** - Replace _**[number]**_ with your Unities Rank so that Unity gear can be used with the correct values (use the **parse** command after to update all of the gear in file with the correct rank and values).
 * **parse** - Will parse all of your gear in your inventories (including MH) to file.
-* **hide** - Will toggle visibility of the GearInfo display.
+* **hide** - will hide all displays but logo and UGS.
 * **show** _**[sub-command]**_ - Replace _**[sub-command]**_ with **haste**, **tp** or **acc**.
   * **haste** - Toggle display of total haste value.
   * **tp** - Toggle display of tp value.
-  * **acc** - Toggle display of accuracy value (recommend off as causes some FPS drops due to on the fly calculations).
+  * **acc** - Toggle display of accuracy value.
+  * **att** - Toggle display of attack value.
   * **dt** - Toggle display of DT, PDT, MDT, BDT, and MDT2 and PDT2 if available + a display of them combined.
   * **dw** - Toggle display of duel wield and needed.
   * **ma** - Toggle display of martial arts and needed.
   * **stp** - Toggle display of Store TP.
+  * **eva** - Toggle display of evasion.
+  * **def** - Toggle display of defence.
+  * **all** - Displays everything.
 * **brd** **_[number]_** - Replace _**[number]** with your parties Bards max March bonus (this will not be permanently saved)
   * **brd add** **_[name] [bonus]_** - Replace **_[name] [bonus]_** with the name of your friends Bard and his march bonus.  
 eg; _**//gi brd add bob 7**_ will add bob with his bonus of 7 to the settings file.  
 This is saved permanently in the settings and will be used when they are in the party and singing songs.
   * _Note that Joachim and Ulmia are added by default since version 1.6.5.2_
   * **brd delete** **_[name]_** - Replace **_[name]_** with the persons settings you wish to remove from the settings file.
+  * **for advanced users creating a bard now creates extra settings to be tweaked manually in the settings file, these include merits, number of empyrean pieces, +songs (on individual basis) and Gjalarhorn true or false
 * **cor** **_[number]_** - Same as above but for Phantom Rolls
   * **cor add** **_[name] [bonus]_**
   * **cor delete** **_[name]_**
