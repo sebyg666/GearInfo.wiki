@@ -53,7 +53,7 @@ eg; _**//gi stp +10**_
 * **save** or **s** **wstp** - Save the current total **Store TP** value displayed as the tp value used in your WeaponSkill set to calculate the number of hits to 1000 tp.  
 eg; _**//gi s wstp**_  
 The display will change appropriately to show you the information.  
-![Imgur](https://i.imgur.com/ovPzmb5.jpg) ![Imgur](https://i.imgur.com/CGBAlfx.png)  
+![Imgur](https://i.imgur.com/sixOLXS.png)
 Notice the change in wording to indicate the **Store TP** value for the WS.
 * **delete** or **d** **wstp** - delete the currently saved value of **Store TP** used in your WS set.  
 
