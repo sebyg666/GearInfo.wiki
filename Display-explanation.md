@@ -1,5 +1,5 @@
 Example displays:  
-![Imgur](https://i.imgur.com/L27g5JD.png)
+![Imgur](https://i.imgur.com/sixOLXS.png)
 
 ### [TP Calculator]
 * **[Tp/hit:##]** - this value shows how much tp you get per hit based on the gear currently equipped.
